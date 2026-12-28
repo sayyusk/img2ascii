@@ -3,7 +3,7 @@ import sys
 import pytest
 from PIL import Image
 
-from gif2fetch.cli import load, main
+from img2ascii.cli import load, main
 
 
 @pytest.fixture
@@ -21,6 +21,6 @@ def test_loads_all_frames(gif):
 @pytest.mark.parametrize("extra", [[], ["-b"], ["-c", "256"], ["-c", "none"]])
 def test_saves_logo(gif, tmp_path, monkeypatch, extra):
     out = tmp_path / "logo.txt"
-    monkeypatch.setattr(sys, "argv", ["gif2fetch", str(gif), "-w", "10", "-o", str(out), *extra])
+    monkeypatch.setattr(sys, "argv", ["img2ascii", str(gif), "-w", "10", "-o", str(out), *extra])
     main()
     assert len(out.read_text(encoding="utf-8").splitlines()) == 5

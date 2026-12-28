@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gif2fetch: PNG/JPG/GIF/WebP to colored terminal art, with animation."""
+"""img2ascii: PNG/JPG/GIF/WebP to colored terminal art, with animation."""
 import argparse, itertools, os, shutil, subprocess, sys, time
 from PIL import Image, ImageOps
 
@@ -104,7 +104,7 @@ def play(frames, width, info, loops, speed):
 
 
 def main():
-    p = argparse.ArgumentParser(prog="gif2fetch", description=__doc__)
+    p = argparse.ArgumentParser(prog="img2ascii", description=__doc__)
     p.add_argument("-V", "--version", action="version", version=f"%(prog)s {__version__}")
     p.add_argument("image")
     p.add_argument("-w", "--width", type=int, default=40)

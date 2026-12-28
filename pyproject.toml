@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gif2fetch"
+name = "img2ascii"
 dynamic = ["version"]
 description = "Turn images and GIFs into colored, animated terminal art for fastfetch"
 readme = "README.md"
@@ -15,7 +15,7 @@ dependencies = ["Pillow>=9.1"]
 dev = ["pytest"]
 
 [project.scripts]
-gif2fetch = "gif2fetch.cli:main"
+img2ascii = "img2ascii.cli:main"
 
 [tool.setuptools.dynamic]
-version = { attr = "gif2fetch.__version__" }
+version = { attr = "img2ascii.__version__" }
